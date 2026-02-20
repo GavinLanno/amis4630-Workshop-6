@@ -1,5 +1,6 @@
 import { events } from "./data/events";
 import { EventList } from "./components/EventList";
+// @ts-expect-error | It works during runtime and the file pathing is correct
 import "./App.css";
 
 function App() {

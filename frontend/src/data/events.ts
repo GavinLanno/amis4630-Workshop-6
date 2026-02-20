@@ -36,8 +36,8 @@ export const events: Event[] = [
         location: "Mershon Auditorium, Columbus, OH",
         description:
             "The Ohio State University Symphony Orchestra performs a program of classical masterworks.",
-        availableTickets: 160,
-        price: 30,
+        availableTickets: 15,
+        price: 0,
     },
     {
         id: 4,
